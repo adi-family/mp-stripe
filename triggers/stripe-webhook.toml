@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Stripe webhook deliveries, verifies Stripe-Signature (HMAC-SHA256 with timestamp tolerance), emits stripe.<event_type> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "stripe-webhook.ts"
+
+[extra]
+webhook_secret_env = "STRIPE_WEBHOOK_SECRET"
+agent = ""
+events = "invoice.payment_failed,charge.dispute.created"
+emit_events = "true"
