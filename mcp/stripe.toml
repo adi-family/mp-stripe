@@ -1,0 +1,6 @@
+name = "Stripe"
+description = "Stripe's official remote MCP server — manage customers, products, prices, invoices, subscriptions, and search Stripe docs."
+
+[transport]
+kind = "http"
+url = "https://mcp.stripe.com"
